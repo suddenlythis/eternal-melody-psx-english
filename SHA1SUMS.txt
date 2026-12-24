@@ -1,0 +1,13 @@
+Eternal Melody (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+197c6046c825d4d4d49a7b2681674bd86b9e85bc  EternalMelody-EN-v1.0.zip
+
+Files inside the zip
+d9978c9cbb4ada3c6c2cea6b38fcad3ae8e0bf62  EternalMelody-EN-v1.0.xdelta
+
+Your original files
+f974eaec0acaed3714cac25b70c64dea4cf274df  Eternal Melody (Japan) (Track 1).bin
+
+After patching
+4bfdfdd14436f3675f3c9e39a81ee957bd384866  Eternal Melody (English) (Track 1).bin
