@@ -96,7 +96,6 @@ text. Nothing about the story, the events or the rules was changed.
 
 ## Not translated
 
-- The voices. The spoken lines stay in Japanese, with the English in the text window.
 - Shop curtains and scrolls that are part of a background picture.
 - The small speech bubble next to the microphone icon while a line is spoken, which is part of the icon.
 - The opening and ending songs, which have no subtitles, as in the original.
